@@ -1,0 +1,2 @@
+
+7e6ca19157006cfa8e496f770befcc70ae2e5b66	{"key":"make-fetch-happen:request-cache:http://registry.npmjs.org/negotiator","integrity":null,"time":1771009079034,"size":"0","metadata":{"time":1771009079034,"url":"http://registry.npmjs.org/negotiator","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/plain;charset=UTF-8","date":"Fri, 13 Feb 2026 18:57:56 GMT","location":"https://registry.npmjs.org/negotiator","vary":"Accept-Encoding"},"options":{"compress":true},"status":301}}

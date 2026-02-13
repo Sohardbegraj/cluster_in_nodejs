@@ -1,0 +1,2 @@
+
+7cdb83c2b3870e0a17379b3052812a74f509aeb0	{"key":"make-fetch-happen:request-cache:http://registry.npmjs.org/statuses/-/statuses-2.0.2.tgz","integrity":null,"time":1771009081389,"size":"0","metadata":{"time":1771009081388,"url":"http://registry.npmjs.org/statuses/-/statuses-2.0.2.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/plain;charset=UTF-8","date":"Fri, 13 Feb 2026 18:57:58 GMT","location":"https://registry.npmjs.org/statuses/-/statuses-2.0.2.tgz","vary":"Accept-Encoding"},"options":{"compress":true},"status":301}}

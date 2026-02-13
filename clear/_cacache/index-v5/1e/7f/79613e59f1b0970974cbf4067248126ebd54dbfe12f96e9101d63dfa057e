@@ -1,0 +1,2 @@
+
+5f33a36cd3d4875255aa16440bbe678e0b4b03ab	{"key":"make-fetch-happen:request-cache:http://registry.npmjs.org/dunder-proto","integrity":null,"time":1771009080714,"size":"0","metadata":{"time":1771009080714,"url":"http://registry.npmjs.org/dunder-proto","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/plain;charset=UTF-8","date":"Fri, 13 Feb 2026 18:57:57 GMT","location":"https://registry.npmjs.org/dunder-proto","vary":"Accept-Encoding"},"options":{"compress":true},"status":301}}

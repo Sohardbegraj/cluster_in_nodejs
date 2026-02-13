@@ -1,0 +1,2 @@
+
+9642fd3d0676b0043fc4f1cad818cc8325e1e40a	{"key":"make-fetch-happen:request-cache:http://registry.npmjs.org/math-intrinsics","integrity":null,"time":1771009080400,"size":"0","metadata":{"time":1771009080400,"url":"http://registry.npmjs.org/math-intrinsics","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/plain;charset=UTF-8","date":"Fri, 13 Feb 2026 18:57:57 GMT","location":"https://registry.npmjs.org/math-intrinsics","vary":"Accept-Encoding"},"options":{"compress":true},"status":301}}

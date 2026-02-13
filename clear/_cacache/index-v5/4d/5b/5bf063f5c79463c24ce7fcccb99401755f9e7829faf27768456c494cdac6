@@ -1,0 +1,2 @@
+
+c798a1815b394564bba7b605dd0567230b15257d	{"key":"make-fetch-happen:request-cache:http://registry.npmjs.org/side-channel-list","integrity":null,"time":1771009079758,"size":"0","metadata":{"time":1771009079758,"url":"http://registry.npmjs.org/side-channel-list","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/plain;charset=UTF-8","date":"Fri, 13 Feb 2026 18:57:56 GMT","location":"https://registry.npmjs.org/side-channel-list","vary":"Accept-Encoding"},"options":{"compress":true},"status":301}}

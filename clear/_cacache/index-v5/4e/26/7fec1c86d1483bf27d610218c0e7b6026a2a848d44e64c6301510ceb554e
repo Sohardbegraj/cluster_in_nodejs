@@ -1,0 +1,2 @@
+
+e7d86eba63a21bb7d6f62c7f05ecd337e8c21700	{"key":"make-fetch-happen:request-cache:http://registry.npmjs.org/iconv-lite","integrity":null,"time":1771009079039,"size":"0","metadata":{"time":1771009079039,"url":"http://registry.npmjs.org/iconv-lite","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/plain;charset=UTF-8","date":"Fri, 13 Feb 2026 18:57:56 GMT","location":"https://registry.npmjs.org/iconv-lite","vary":"Accept-Encoding"},"options":{"compress":true},"status":301}}

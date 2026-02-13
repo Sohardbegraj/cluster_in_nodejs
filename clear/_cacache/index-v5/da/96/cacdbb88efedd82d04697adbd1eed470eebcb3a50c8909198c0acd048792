@@ -1,0 +1,2 @@
+
+658f9674c2ca2cbd810d8bf310a0a03e2b14b078	{"key":"make-fetch-happen:request-cache:http://registry.npmjs.org/once","integrity":null,"time":1771009077790,"size":"0","metadata":{"time":1771009077789,"url":"http://registry.npmjs.org/once","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/plain;charset=UTF-8","date":"Fri, 13 Feb 2026 18:57:54 GMT","location":"https://registry.npmjs.org/once","vary":"Accept-Encoding"},"options":{"compress":true},"status":301}}

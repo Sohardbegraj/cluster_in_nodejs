@@ -1,0 +1,2 @@
+
+f824fbaf8f161ed600de3cc268345685f207ae8c	{"key":"make-fetch-happen:request-cache:http://registry.npmjs.org/es-object-atoms","integrity":null,"time":1771009080402,"size":"0","metadata":{"time":1771009080402,"url":"http://registry.npmjs.org/es-object-atoms","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/plain;charset=UTF-8","date":"Fri, 13 Feb 2026 18:57:57 GMT","location":"https://registry.npmjs.org/es-object-atoms","vary":"Accept-Encoding"},"options":{"compress":true},"status":301}}

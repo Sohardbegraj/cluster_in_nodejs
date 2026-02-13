@@ -1,0 +1,2 @@
+
+9336da94c5c59e7cebfc7fc9ff026047138e47e1	{"key":"make-fetch-happen:request-cache:http://registry.npmjs.org/express/-/express-5.2.1.tgz","integrity":null,"time":1771009081711,"size":"0","metadata":{"time":1771009081711,"url":"http://registry.npmjs.org/express/-/express-5.2.1.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/plain;charset=UTF-8","date":"Fri, 13 Feb 2026 18:57:58 GMT","location":"https://registry.npmjs.org/express/-/express-5.2.1.tgz","vary":"Accept-Encoding"},"options":{"compress":true},"status":301}}

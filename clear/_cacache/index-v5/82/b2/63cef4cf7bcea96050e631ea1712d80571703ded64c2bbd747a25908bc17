@@ -1,0 +1,2 @@
+
+52882114dc5d0ec9ce3c1584e6889983e5b55c72	{"key":"make-fetch-happen:request-cache:http://registry.npmjs.org/debug/-/debug-4.4.3.tgz","integrity":null,"time":1771009081556,"size":"0","metadata":{"time":1771009081556,"url":"http://registry.npmjs.org/debug/-/debug-4.4.3.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/plain;charset=UTF-8","date":"Fri, 13 Feb 2026 18:57:58 GMT","location":"https://registry.npmjs.org/debug/-/debug-4.4.3.tgz","vary":"Accept-Encoding"},"options":{"compress":true},"status":301}}

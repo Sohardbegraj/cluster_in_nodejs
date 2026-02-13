@@ -1,0 +1,2 @@
+
+5dbbd944772978de35255adb71cd446b06b07572	{"key":"make-fetch-happen:request-cache:http://registry.npmjs.org/es-errors","integrity":null,"time":1771009079752,"size":"0","metadata":{"time":1771009079752,"url":"http://registry.npmjs.org/es-errors","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/plain;charset=UTF-8","date":"Fri, 13 Feb 2026 18:57:56 GMT","location":"https://registry.npmjs.org/es-errors","vary":"Accept-Encoding"},"options":{"compress":true},"status":301}}

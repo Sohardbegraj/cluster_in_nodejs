@@ -1,0 +1,2 @@
+
+f5e4ab4399535e9f1567a8ded84e76c8f0376c48	{"key":"make-fetch-happen:request-cache:http://registry.npmjs.org/cookie","integrity":null,"time":1771009077825,"size":"0","metadata":{"time":1771009077825,"url":"http://registry.npmjs.org/cookie","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/plain;charset=UTF-8","date":"Fri, 13 Feb 2026 18:57:54 GMT","location":"https://registry.npmjs.org/cookie","vary":"Accept-Encoding"},"options":{"compress":true},"status":301}}

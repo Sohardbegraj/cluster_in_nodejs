@@ -1,0 +1,2 @@
+
+77979f3bd86e58f3c74a7953e67d6fb226ab66d4	{"key":"make-fetch-happen:request-cache:http://registry.npmjs.org/depd","integrity":null,"time":1771009077751,"size":"0","metadata":{"time":1771009077751,"url":"http://registry.npmjs.org/depd","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/plain;charset=UTF-8","date":"Fri, 13 Feb 2026 18:57:54 GMT","location":"https://registry.npmjs.org/depd","vary":"Accept-Encoding"},"options":{"compress":true},"status":301}}

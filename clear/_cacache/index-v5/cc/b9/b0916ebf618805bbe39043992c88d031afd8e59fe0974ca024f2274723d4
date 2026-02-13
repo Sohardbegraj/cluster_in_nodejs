@@ -1,0 +1,2 @@
+
+8a5b581417ed2874af00243b7e8514db769d0c5a	{"key":"make-fetch-happen:request-cache:http://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz","integrity":null,"time":1771009081267,"size":"0","metadata":{"time":1771009081267,"url":"http://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz","reqHeaders":{},"resHeaders":{"content-type":"text/plain;charset=UTF-8","date":"Fri, 13 Feb 2026 18:57:58 GMT","location":"https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz","vary":"Accept-Encoding"},"options":{"compress":true},"status":301}}
